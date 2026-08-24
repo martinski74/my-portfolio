@@ -49,11 +49,10 @@
       "title": "QR Code Generator",
       "description": "Generate QR codes instantly from any text, URL, or contact info."
     },
-    "textToSpeach": {
-      "title": "Text to Speach ",
-      "description": "A web application that transforms entered text into speech directly in the browser, without a server or installation."
+    "pharmacy": {
+      "title": "Pharmacy",
+      "description": "A web application that tracks inventory, with the ability to add, edit, and remove medications"
     }
-    
   },
   "contact": {
     "title": "Let's Connect",

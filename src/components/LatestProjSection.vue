@@ -3,7 +3,7 @@
     <div class="px-4 xl:pl-16">
       <div class="mb-4 md:flex md:justify-between xl:pr-16">
         <h2 class="text-4xl font-bold text-white">
-          {{ $t('projects.title') }}
+          {{ $t("projects.title") }}
         </h2>
       </div>
       <ul
@@ -14,7 +14,7 @@
           <div
             class="h-52 md:h-[24rem] rounded-t-xl relative group bg-cover bg-center"
             :style="{
-              backgroundImage: `url(${project.image})`,
+              backgroundImage: `url(${project.image})`
             }"
           >
             <div
@@ -102,57 +102,57 @@
   </section>
 </template>
 <script setup>
-import { ref, computed } from 'vue';
-import chatFirebaseImg from '@/assets/chat-firebase.png';
-import foodReactImg from '@/assets/food-react.png';
-import githubImg from '@/assets/github.jpeg';
-import qrGgen from '@/assets/qr-gen.png';
-import textToSpeach from '@/assets/textToSpeach.png';
+import { ref, computed } from "vue";
+import chatFirebaseImg from "@/assets/chat-firebase.png";
+import foodReactImg from "@/assets/food-react.png";
+import githubImg from "@/assets/github.jpeg";
+import qrGgen from "@/assets/qr-gen.png";
+import pharmacy from "@/assets/pharmacy.png";
 const Projects = ref([
   {
     id: 1,
-    category: 'web development',
+    category: "web development",
     image: chatFirebaseImg,
-    translationKey: 'chatApp',
-    technologies: ['vue.js 3', 'Firebase'],
-    gitURL: 'https://github.com/martinski74/chat-firebas-vue',
-    webURL: 'https://firechat-vue-86f94.firebaseapp.com/',
+    translationKey: "chatApp",
+    technologies: ["vue.js 3", "Firebase"],
+    gitURL: "https://github.com/martinski74/chat-firebas-vue",
+    webURL: "https://firechat-vue-86f94.firebaseapp.com/"
   },
   {
     id: 2,
-    category: 'web development',
+    category: "web development",
     image: foodReactImg,
-    translationKey: 'foodRecipes',
-    technologies: ['React.js', 'Express', 'MongoDB'],
-    gitURL: 'https://github.com/martinski74/food-recipes-react',
-    webURL: 'https://food-recipes-client.netlify.app/',
+    translationKey: "foodRecipes",
+    technologies: ["React.js", "Express", "MongoDB"],
+    gitURL: "https://github.com/martinski74/food-recipes-react",
+    webURL: "https://food-recipes-client.netlify.app/"
   },
   {
     id: 3,
-    category: 'web development',
+    category: "web development",
     image: githubImg,
-    translationKey: 'githubSearch',
-    technologies: ['vue.js 2', 'vuex'],
-    gitURL: 'https://github.com/martinski74/app-github-search',
-    webURL: 'https://github-search-vue.netlify.app/',
+    translationKey: "githubSearch",
+    technologies: ["vue.js 2", "vuex"],
+    gitURL: "https://github.com/martinski74/app-github-search",
+    webURL: "https://app-github-search.pages.dev"
   },
-   {
+  {
     id: 4,
-    category: 'web development',
+    category: "web development",
     image: qrGgen,
-    translationKey: 'qrGenerator',
-    technologies: ['vue.js 3'],
-    gitURL: 'https://github.com/martinski74/qr-code-generator',
-    webURL: 'https://qr-code-gene-app.netlify.app/',
+    translationKey: "qrGenerator",
+    technologies: ["vue.js 3"],
+    gitURL: "https://github.com/martinski74/qr-code-generator",
+    webURL: "https://qr-code-generator-eye.pages.dev/"
   },
   {
     id: 5,
-    category: 'web development',
-    image: textToSpeach,
-    translationKey: 'textToSpeach',
-    technologies: ['Vue.js','Vite'],
-    gitURL: 'https://github.com/martinski74/text-to-speach',
-    webURL: 'https://text-to-speach-app.netlify.app',
+    category: "web development",
+    image: pharmacy,
+    translationKey: "pharmacy",
+    technologies: ["React.js", "TypeScript"],
+    gitURL: "https://github.com/martinski74/pharmacy",
+    webURL: "https://pharmacy-4zl.pages.dev/"
   }
 ]);
 </script>
