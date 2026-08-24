@@ -152,7 +152,7 @@ const Projects = ref([
     translationKey: "pharmacy",
     technologies: ["React.js", "TypeScript"],
     gitURL: "https://github.com/martinski74/pharmacy",
-    webURL: "https://pharmacy-4zl.pages.dev/"
+    webURL: "https://vue-my-portfolio.netlify.app/"
   }
 ]);
 </script>
